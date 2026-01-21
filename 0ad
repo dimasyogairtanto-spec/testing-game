@@ -1,0 +1,25 @@
+device: lenovo ideapad
+cpu: intel celeron
+gpu: 
+driver: opengl
+
+
+dekstop environment: gnome
+
+
+
+low
+100: aman
+200: crash
+
+medium:
+100: aman
+200: crash
+
+high
+100: aman
+200: crash
+
+extrimly high (shadow)
+100: aman
+200: crash
